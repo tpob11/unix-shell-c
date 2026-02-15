@@ -2,6 +2,7 @@
 
 A minimal Unix-style shell written in C.  
 Built to demonstrate process control, system calls, and low-level program execution in a Unix environment.
+**This is a school lab/project**
 
 ## Features
 
@@ -19,7 +20,7 @@ Built to demonstrate process control, system calls, and low-level program execut
 - Input parsing
 - Memory management fundamentals
 - Error handling and debugging
-- Foreground vs background execution (if implemented)
+- Foreground vs background execution
 
 ## Example Usage
 
